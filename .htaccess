@@ -1,0 +1,18 @@
+# Redirect .html to .php
+RewriteEngine On
+
+# If accessing a .html file, redirect to .php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+)\.html$ $1.php [L,R=301]
+
+# Also handle cases where .html file exists but we want .php
+RewriteRule ^(.+)\.html$ $1.php [L,R=301]
+
+# Set default directory index
+DirectoryIndex index.php index.html
+
+# Prevent directory listing
+Options -Indexes
+
+# Error pages
+ErrorDocument 404 /PortfolioWebsite/index.php

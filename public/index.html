@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Website - แสดงผลงานและประสบการณ์">
+    <title>Portfolio | หน้าแรก</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Port<span>folio</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">หน้าแรก</a></li>
+                <li><a href="about.html" class="nav-link">เกี่ยวกับฉัน</a></li>
+                <li><a href="portfolio.html" class="nav-link">ผลงาน</a></li>
+                <li><a href="blog.html" class="nav-link">บล็อค</a></li>
+                <li><a href="projects.html" class="nav-link">โปรเจกต์</a></li>
+                <li><a href="contact.html" class="nav-link">ติดต่อ</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">ยินดีต้อนรับสู่ Portfolio ของฉัน</p>
+            <h1 class="hero-title">สวัสดี ฉันคือ <span class="highlight">Creative Developer</span></h1>
+            <p class="hero-description">ฉันคือนักพัฒนาเว็บไซต์ที่หลงใหลในการสร้างประสบการณ์ดิจิทัลที่สวยงาม</p>
+            <div class="hero-buttons">
+                <a href="portfolio.html" class="btn btn-primary"><i class="fas fa-folder-open"></i> ดูผลงาน</a>
+                <a href="contact.html" class="btn btn-secondary"><i class="fas fa-envelope"></i> ติดต่อฉัน</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="featuredWorks">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">ผลงานเด่น</p>
+                <h2 class="section-title">ผลงานล่าสุดของฉัน</h2>
+            </div>
+            <div class="cards-grid" id="postsGrid">
+                <article class="card" data-category="Portfolio">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" alt="E-Commerce Platform" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=1" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Portfolio</span>
+                        <h3 class="card-title">E-Commerce Platform</h3>
+                        <p class="card-description">พัฒนาแพลตฟอร์มอีคอมเมิร์ซที่ทันสมัย</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 15 Jan 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" data-category="Portfolio">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=250&fit=crop" alt="Fitness Tracking App" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=2" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Portfolio</span>
+                        <h3 class="card-title">Fitness Tracking App</h3>
+                        <p class="card-description">แอพติดตามสุขภาพและการออกกำลังกาย</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 20 Dec 2025</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" data-category="Blog">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop" alt="วิธีเริ่มต้น Web Development" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=4" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Blog</span>
+                        <h3 class="card-title">วิธีเริ่มต้น Web Development</h3>
+                        <p class="card-description">คู่มือสำหรับผู้เริ่มต้นเรียนรู้การพัฒนาเว็บ</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 15 Jan 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" data-category="Blog">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop" alt="10 เทคนิคการเขียนโค้ด" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=5" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Blog</span>
+                        <h3 class="card-title">10 เทคนิคการเขียนโค้ด</h3>
+                        <p class="card-description">เทคนิคที่จะช่วยให้คุณเขียนโค้ดได้ดีขึ้น</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 10 Jan 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" data-category="Blog">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400&h=250&fit=crop" alt="หลักการ UI/UX ที่ดี" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=6" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Blog</span>
+                        <h3 class="card-title">หลักการ UI/UX ที่ดี</h3>
+                        <p class="card-description">เรียนรู้หลักการออกแบบ UI/UX ที่ดี</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 05 Jan 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" data-category="Projects">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="DDDD" loading="lazy">
+                        <div class="card-overlay">
+                            <a href="post.html?id=7" class="card-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Projects</span>
+                        <h3 class="card-title">DDDD</h3>
+                        <p class="card-description">ไลบรารี React Component ที่พร้อมใช้งาน</p>
+                        <div class="card-meta">
+                            <span class="card-date"><i class="far fa-calendar"></i> 20 Jan 2026</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats-section" style="background:var(--bg-darker);">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">ผลงานทั้งหมด</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Portfolio</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">บทความ</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">โปรเจกต์</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Portfolio. สงวนลิขสิทธิ์ทุกประการ.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "title": "e-commerce website",
+            "category": "Portfolio",
+            "description": "",
+            "content": "https:\/\/webdd-347cb.web.app\/announcement.html",
+            "image": "https:\/\/images.unsplash.com\/photo-1461749280684-dccba630e2f6?w=400&amp;amp;amp;h=250&amp;amp;amp;fit=crop",
+            "status": "published",
+            "date": "2026-02-15",
+            "created_at": "2026-02-15 08:25:15",
+            "link": "https:\/\/webdd-347cb.web.app\/announcement.html"
+        },
+        {
+            "id": 2,
+            "title": "DDDDDDDDD",
+            "category": "Portfolio",
+            "description": "DDDDDDD",
+            "content": "",
+            "image": "https:\/\/images.unsplash.com\/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop",
+            "status": "published",
+            "date": "2026-02-15",
+            "created_at": "2026-02-15 08:27:07"
+        }
+    ]
+}

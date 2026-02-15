@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="รายละเอียดบทความ">
+    <title>บทความ | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .post-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .post-header {
+            margin-bottom: 40px;
+        }
+
+        .post-category {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.1);
+            color: var(--primary-color);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .post-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .post-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        .post-content {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: var(--text-secondary);
+        }
+
+        .post-content p {
+            margin-bottom: 25px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: 30px;
+            transition: var(--transition-fast);
+        }
+
+        .back-link:hover {
+            gap: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Port<span>folio</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">หน้าแรก</a></li>
+                <li><a href="about.html" class="nav-link">เกี่ยวกับฉัน</a></li>
+                <li><a href="portfolio.html" class="nav-link">ผลงาน</a></li>
+                <li><a href="blog.html" class="nav-link">บล็อค</a></li>
+                <li><a href="projects.html" class="nav-link">โปรเจกต์</a></li>
+                <li><a href="contact.html" class="nav-link">ติดต่อ</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="section" style="padding-top: 120px;">
+        <div class="post-container">
+            <a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> กลับ</a>
+
+            <article id="postContent">
+                <!-- Content will be loaded dynamically -->
+                <div class="post-header">
+                    <span class="post-category" id="postCategory">กำลังโหลด...</span>
+                    <h1 class="post-title" id="postTitle">กำลังโหลด...</h1>
+                    <div class="post-meta">
+                        <span id="postDate"><i class="far fa-calendar"></i> กำลังโหลด...</span>
+                    </div>
+                </div>
+                <img src="" alt="" class="post-image" id="postImage" style="display:none;">
+                <div class="post-content" id="postBody">
+                    <p>กำลังโหลดเนื้อหา...</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Portfolio. สงวนลิขสิทธิ์ทุกประการ.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Posts data (static version)
+        const postsData = [
+            {
+                id: 1,
+                title: "E-Commerce Platform",
+                category: "Portfolio",
+                description: "พัฒนาแพลตฟอร์มอีคอมเมิร์ซที่ทันสมัย",
+                content: "โปรเจกต์นี้เป็นการพัฒนาระบบ E-Commerce เต็มรูปแบบ รองรับการชำระเงินออนไลน์ ระบบตะกร้าสินค้า และการจัดการสต็อก",
+                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop",
+                date: "2026-01-15"
+            },
+            {
+                id: 2,
+                title: "Fitness Tracking App",
+                category: "Portfolio",
+                description: "แอพติดตามสุขภาพและการออกกำลังกาย",
+                content: "แอปพลิเคชันสำหรับติดตามการออกกำลังกาย นับแคลอรี่ และวางแผนการออกกำลังกายรายวัน",
+                image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=400&fit=crop",
+                date: "2025-12-20"
+            },
+            {
+                id: 4,
+                title: "วิธีเริ่มต้น Web Development",
+                category: "Blog",
+                description: "คู่มือสำหรับผู้เริ่มต้นเรียนรู้การพัฒนาเว็บ",
+                content: "บทความนี้จะแนะนำขั้นตอนการเริ่มต้นเรียนรู้ Web Development ตั้งแต่พื้นฐาน HTML, CSS, JavaScript ไปจนถึง Framework ต่างๆ",
+                image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop",
+                date: "2026-01-15"
+            },
+            {
+                id: 5,
+                title: "10 เทคนิคการเขียนโค้ด",
+                category: "Blog",
+                description: "เทคนิคที่จะช่วยให้คุณเขียนโค้ดได้ดีขึ้น",
+                content: "รวม 10 เทคนิคสำคัญที่นักพัฒนาควรรู้ ตั้งแต่การตั้งชื่อตัวแปร การเขียน Clean Code ไปจนถึงการทำ Code Review",
+                image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=400&fit=crop",
+                date: "2026-01-10"
+            },
+            {
+                id: 6,
+                title: "หลักการ UI/UX ที่ดี",
+                category: "Blog",
+                description: "เรียนรู้หลักการออกแบบ UI/UX ที่ดี",
+                content: "หลักการพื้นฐานในการออกแบบ User Interface และ User Experience ที่จะทำให้ผลิตภัณฑ์ของคุณใช้งานง่ายและน่าสนใจ",
+                image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&h=400&fit=crop",
+                date: "2026-01-05"
+            },
+            {
+                id: 7,
+                title: "DDDD",
+                category: "Projects",
+                description: "ไลบรารี React Component ที่พร้อมใช้งาน",
+                content: "Open source project สำหรับ React Components ที่สามารถนำไปใช้ในโปรเจกต์ต่างๆ ได้ทันที",
+                image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=400&fit=crop",
+                date: "2026-01-20"
+            },
+            {
+                id: 8,
+                title: "Image Recognition API",
+                category: "Projects",
+                description: "API สำหรับจดจำรูปภาพด้วย AI",
+                content: "API ที่ใช้ Machine Learning ในการจดจำและจำแนกรูปภาพ รองรับหลายภาษาและมี SDK สำหรับหลาย Platform",
+                image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=400&fit=crop",
+                date: "2025-12-15"
+            }
+        ];
+
+        // Get post ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const postId = parseInt(urlParams.get('id'));
+
+        // Find post
+        const post = postsData.find(p => p.id === postId);
+
+        if (post) {
+            document.getElementById('postCategory').textContent = post.category;
+            document.getElementById('postTitle').textContent = post.title;
+            document.getElementById('postDate').innerHTML = '<i class="far fa-calendar"></i> ' + new Date(post.date).toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: 'numeric' });
+            document.getElementById('postImage').src = post.image;
+            document.getElementById('postImage').alt = post.title;
+            document.getElementById('postImage').style.display = 'block';
+            document.getElementById('postBody').innerHTML = '<p>' + post.content + '</p>';
+            document.title = post.title + ' | Portfolio';
+        } else {
+            document.getElementById('postTitle').textContent = 'ไม่พบบทความ';
+            document.getElementById('postCategory').textContent = 'Error';
+            document.getElementById('postBody').innerHTML = '<p>ไม่พบบทความที่คุณต้องการ กรุณากลับไปหน้าหลัก</p>';
+        }
+    </script>
+</body>
+
+</html>
